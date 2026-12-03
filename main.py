@@ -1,0 +1,22 @@
+# main.py - Hello Payments
+# Prints a welcome screen and an account summary for a fictional payments app.
+
+print("*" * 40)          # "*" * 40 repeats the star 40 times
+print("   Welcome to PayLite - Simple Payments")
+print("*" * 40)
+print()                  # an empty print() prints a blank line
+
+print("Account holder:", "Anna de Vries")
+print("Account number:", "NL00-PAYL-0001")
+print("Currency:      ", "EUR")
+print()
+
+print("Recent transactions")
+print("-" * 40)
+print("Salary            +", 2500)
+print("Rent              -", 1200)
+print("Groceries         -", 85)
+print("-" * 40)
+print("Balance:           ", 2500 - 1200 - 85, "EUR")
+print()
+print("Thank you for using PayLite!")
